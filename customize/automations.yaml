@@ -76,6 +76,10 @@ automation.bedroom_button_pressed:
   friendly_name: !secret home_automation_user03_automation_button_pressed
   icon: mdi:lamp
 
+automation.bedroom_2_button_pressed:
+  friendly_name: !secret home_automation_user04_automation_button_pressed
+  icon: mdi:lamp
+
 automation.turn_on_night_light_at_sunset:
   friendly_name: Turn On Night-Light at Sunset
   icon: mdi:led-strip

@@ -21,6 +21,9 @@ cards:
       - entity: sensor.4_in_1_sensor_battery_level
         name: Guest Bathroom
       - entity: sensor.hue_smart_button_1_battery
+        name: !secret home_automation_user03_hue_smart_button_1_battery
+      - entity: sensor.hue_smart_button_2_battery
+        name: !secret home_automation_user04_hue_smart_button_1_battery
 
   - type: entities
     title: Smoke Alarms

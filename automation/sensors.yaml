@@ -124,3 +124,32 @@
             # on, don't want to restore that previous dim light.
             brightness: 255
 
+- alias: Bedroom 2 Button Pressed
+  id: bedroom_2_button_pressed
+  triggers:
+    - trigger: state
+      entity_id: event.hue_smart_button_2_button_1
+      attribute: event_type
+      to:
+        - long_press
+        - long_release
+        - short_release
+  mode: queued
+  actions:
+    - if:
+        - alias: Light is on, any brightness
+          condition: state
+          entity_id: light.hue_essential_lamp_1
+          state: "on"
+      then:
+        - alias: Turn it off
+          action: light.turn_off
+          target:
+            entity_id: light.hue_essential_lamp_1
+      else:
+        - action: light.turn_on
+          data:
+            entity_id: light.hue_essential_lamp_1
+            brightness: 255
+            rgb_color: [255, 197, 150]
+
