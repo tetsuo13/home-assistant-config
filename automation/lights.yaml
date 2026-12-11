@@ -22,9 +22,33 @@
     data:
       entity_id:
         - light.hue_white_lamp_1
-        - light.hue_white_lamp_3
       brightness: 255
       transition: 1800
+
+- alias: Turn on Bedroom Light in Morning
+  id: turn_on_bedroom_light_in_morning
+  description: >-
+    Fade light in on weekday mornings to simulate a sunrise next to
+    face to wake up.
+  initial_state: true
+  triggers:
+    trigger: time
+    at: "05:30:00"
+  conditions:
+    - condition: time
+      weekday:
+        - mon
+        - tue
+        - wed
+        - thu
+        - fri
+  actions:
+    action: light.turn_on
+    data:
+      entity_id:
+        - light.hue_white_lamp_3
+      brightness: 255
+      transition: 300
 
 - alias: Turn Off Lights Before Work
   id: turn_off_lights_before_work
