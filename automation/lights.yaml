@@ -33,7 +33,7 @@
   initial_state: true
   triggers:
     trigger: time
-    at: "05:30:00"
+    at: "05:45:00"
   conditions:
     - condition: time
       weekday:
@@ -48,7 +48,7 @@
       entity_id:
         - light.hue_white_lamp_3
       brightness: 255
-      transition: 300
+      transition: 900
 
 - alias: Turn Off Lights Before Work
   id: turn_off_lights_before_work
