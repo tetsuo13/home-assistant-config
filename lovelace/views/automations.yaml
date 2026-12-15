@@ -26,7 +26,7 @@ cards:
     entities:
       - entity: automation.turn_on_lights_to_wake_us_up
       - entity: automation.turn_on_bedroom_light_in_morning
-        name: !secret home_automation_user03_automation_turn_on_bedroom_light_in_morning
+        name: !secret user03_automation_turn_on_bedroom_light_in_morning
       - entity: automation.turn_off_lights_before_work
       - entity: automation.turn_on_lights_before_sunset
       - entity: automation.turn_off_lee_s_bedside_at_night

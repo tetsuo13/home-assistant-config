@@ -73,11 +73,11 @@ automation.turn_off_lee_s_bedside_at_night:
   icon: mdi:lamp
 
 automation.bedroom_button_pressed:
-  friendly_name: !secret home_automation_user03_automation_button_pressed
+  friendly_name: !secret user03_automation_button_pressed
   icon: mdi:lamp
 
 automation.bedroom_2_button_pressed:
-  friendly_name: !secret home_automation_user04_automation_button_pressed
+  friendly_name: !secret user04_automation_button_pressed
   icon: mdi:lamp
 
 automation.turn_on_night_light_at_sunset:
