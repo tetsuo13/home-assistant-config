@@ -67,6 +67,15 @@
               data:
                 audio_file: christmas01.mp3
                 everywhere: false
+        - conditions:
+            - condition: state
+              entity_id: binary_sensor.new_years_day
+              state: "on"
+          sequence:
+            - action: script.sonos_play_file
+              data:
+                audio_file: new_years.mp3
+                everywhere: false
       default:
         - action: script.sonos_say
           data:
@@ -139,6 +148,15 @@
             - action: script.sonos_play_file
               data:
                 audio_file: christmas01.mp3
+                everywhere: false
+        - conditions:
+            - condition: state
+              entity_id: binary_sensor.new_years_day
+              state: "on"
+          sequence:
+            - action: script.sonos_play_file
+              data:
+                audio_file: new_years.mp3
                 everywhere: false
       default:
         - action: script.sonos_say

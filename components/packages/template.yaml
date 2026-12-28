@@ -15,6 +15,12 @@ template:
         name: Month of Christmas
         state: "{{ now().month == 12 }}"
 
+      - default_entity_id: binary_sensor.new_years_day
+        name: New Year's Day
+        state: >
+          {% set today = now() %}
+          {{ today.month == 1 and today.day == 1 }}
+
       - default_entity_id: binary_sensor.today_is_someones_birthday
         name: Today is Someone's Birthday
         state: !secret birthday_evaluator
